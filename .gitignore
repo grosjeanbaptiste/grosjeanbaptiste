@@ -15,3 +15,6 @@ cv.json
 # Python caches (the removed site copy left some behind)
 __pycache__/
 .pytest_cache/
+
+# graphify knowledge graph: local only, never committed
+/graphify-out/
